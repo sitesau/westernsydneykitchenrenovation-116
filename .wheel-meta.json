@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1078,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-116",
+  "project": "kitchen-renovations-western-sydney-beginner-guide-cdd3b6aae743c",
+  "parent_t1_ref": "westernsydneykitchenrenovation-158",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations western sydney beginner guide",
+  "intended_url": "https://sites-e470-2.web.app/kitchen-renovations-western-sydney-beginner-guide-cdd3b6aae743c/",
+  "tier": "T2",
+  "writeback_nonce": "9e0f04c504c4522f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-western-sydney-what-to-expect-9d84f83e61903/",
+      "anchor": "this kitchen renovations western sydney what to expect guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
